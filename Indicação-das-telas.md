@@ -1,0 +1,1 @@
+## Explicação de quais telas serão estáticas e quais serão dinâmicas

@@ -1,6 +1,6 @@
 ## Documentação do desenvolvimento do projeto
 
-- A programação do projeto não saiu muito do protótipo, onde as telas utilizadas para a criação do projeto foram a tela inicial, a Tela de Login, a tela principal, a Tela Menu, e a tela que vai dar início a tela com mais conteúdo, a Tela de Estilos Musicais.
+A programação do projeto não saiu muito do protótipo, onde as telas utilizadas para a criação do projeto foram a tela inicial, a Tela de Login, a tela principal, a Tela Menu, e a tela que vai dar início a tela com mais conteúdo, a Tela de Estilos Musicais.
 
 * Na tela inicial, não existe muito conteúdo, mas a mesma foi feita apenas para mostrar como ficaria o início do aplicativo, mas a tela ficaria com um botão no centro e um GIF passaria pela parte de trás (**não funcionou**).
 * Na tela principal, existiriam 4 botões centrais onde cada botão iria mandar para um caminho diferente, e cada um iria mandar para a tela que fica no nome do botão.

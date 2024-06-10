@@ -5,12 +5,11 @@ Este aplicativo foi criado para celebrar e honrar a rica história e cultura da 
 
 ### :calendar: 25 de Janeiro
 
-Marque no seu calendário e junte-se a nós na celebração do aniversário desta maravilhosa cidade!
+Marque no seu calendário e junte-se a nós na celebração do aniversário desta cidade!
 
 ### :heart: Amor por São Paulo
 
-Compartilhe seu amor por São Paulo usando nosso aplicativo e vamos celebrar juntos!
-
+Compartilhe seu amor por São Paulo usando nosso aplicativo!
 ---
 
-Feito com :heart: por Moisés e Damasceno
+Feito com por Moisés e Damasceno

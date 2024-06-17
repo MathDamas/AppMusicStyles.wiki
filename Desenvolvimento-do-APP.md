@@ -8,4 +8,3 @@ A programação do projeto não saiu muito do protótipo, onde as telas utilizad
 
 ## Continuação do desenvolvimento do projeto
 
-- A ser escrito...
